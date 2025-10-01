@@ -3,12 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejemplo 1</title>
+    <title>Document</title>
 </head>
 <body>
-    <h1>Hola caracola!</h1>
-    <?php
-        echo "<h4>A las tres nos vamos!!!!</h4>";
-    ?>
+    
+
+<?php
+
+for ($i=1; $i <= 10 ; $i++) { 
+    echo $_GET['txtNum1'] . " x " . $i . " = " . $_GET['txtNum1'] * $i . "<br>";
+} ?>
+
 </body>
 </html>
