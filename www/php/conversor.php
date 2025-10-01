@@ -8,12 +8,7 @@
 <body>
     
 <?php
-
-if(($_GET['txtNum1'])>0 && ($_GET['txtNum1']<100)){ 
     echo $_GET['txtNum1'] . " milla/s gastan " . $_GET['txtNum1']*0.04 . " galones";
-} else {
-    echo "No has introducido ninguna cantidad";
-}
 
 
 ?>
