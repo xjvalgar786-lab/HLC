@@ -17,7 +17,7 @@
     <script>
         frmConversor.addEventListener("submit" , validarDatos);
         function validarDatos(event){
-            let num = parseInt(document.getElementById("txtNum1").value);
+            let num = parseInt(document.getElementById("txtNum1").value.trim);
             if(!isNaN(num)){
                 event.preventDefault(); 
                 alert(num + " no es nu número");
