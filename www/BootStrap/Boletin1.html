@@ -39,11 +39,14 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
               <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                  <a class="nav-link active text-light" aria-current="page" href="#"
+                  <a
+                    class="nav-link active text-light"
+                    aria-current="page"
+                    href="#"
                     >Comunicaciones</a
                   >
                 </li>
-                <li class="nav-item ">
+                <li class="nav-item">
                   <a class="nav-link text-light" href="#">Link</a>
                 </li>
                 <li class="nav-item text-light">
@@ -169,20 +172,49 @@
           class="carousel slide"
           data-bs-ride="carousel"
         >
-        <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleAutoplaying"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleAutoplaying"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleAutoplaying"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
           <div class="carousel-inner">
             <div class="carousel-item active">
-              <img src="http://www.w3schools.com/w3images/lights.jpg" class="d-block w-100" alt="..." />
+              <img
+                src="http://www.w3schools.com/w3images/lights.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
             </div>
             <div class="carousel-item active">
-              <img src="http://www.w3schools.com/w3images/nature.jpg" class="d-block w-100" alt="..." />
+              <img
+                src="http://www.w3schools.com/w3images/nature.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
             </div>
             <div class="carousel-item active">
-              <img src="http://www.w3schools.com/w3images/fjords.jpg" class="d-block w-100" alt="..." />
+              <img
+                src="http://www.w3schools.com/w3images/fjords.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
             </div>
           </div>
           <button
@@ -206,17 +238,77 @@
         </div>
       </div>
       <div class="row">
-        <div class="col-12 col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+        <div class="col-12 col-md-10 offset-md-1 col-lg-6 offset-lg-2">
+          <form>
+            <div class="mb-3" placeholder="Nombre">
+              <label
+                for="exampleInputEmail1"
+                class="form-label"
+                placeholder="Nombre"
+                >Nombre</label
+              >
 
+              <input
+                type="email"
+                class="form-control"
+                id="exampleInputEmail1"
+                aria-describedby="emailHelp"
+                placeholder="Nombre"
+              />
+            </div>
+            <div class="mb-3" placeholder="Apellido">
+              <label for="exampleInputPassword1" class="form-label"
+                >Apellido</label
+              >
+              <input
+                type="password"
+                class="form-control"
+                id="exampleInputPassword1"
+                placeholder="Apellido"
+              />
+            </div>
+            <div class="row">
+              <div class="col-auto">
+                <label for="telefono" class="form-label">Telefono</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="telefono"
+                  placeholder="Telefono"
+                />
+              </div>
 
+              <div class="col-auto">
+                <label for="fnacimiento" class="form-labal"> </label>
 
-
-
-          
-
+                <select class="form-select" aria-label="Default select example">
+                  <option selected>ODia</option>
+                  <option value="1">One</option>
+                  <option value="2">Two</option>
+                  <option value="3">Three</option>
+                </select>
+              </div>
+              <div class="col-auto">
+                <select class="form-select" aria-label="Default select example">
+                  <option selected>Mes</option>
+                  <option value="1">One</option>
+                  <option value="2">Two</option>
+                  <option value="3">Three</option>
+                </select>
+              </div>
+            </div>
+          </form>
         </div>
-
-
+      </div>
+      <div class="mb-3">
+        <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
       </div>
     </div>
 
